@@ -1,9 +1,9 @@
 {
-  "versionCode": 1,
-  "versionName": "1.0.0",
-  "apkUrl": "https://github.com/zhangtianxuan/tianxuan-releases/releases/download/v1.0.0/Tianxuan-1.0.0.apk",
-  "apkChecksum": "sha256:9e0c085d849d076ec5fb1079fbb43b7aa1149f9e216dd28a136c1dad9545c179",
-  "notes": "首版：流式对话、附图理解、Markdown 渲染、文生图/文生视频、语音输入与朗读、拍照附图、视频全屏、App 内自更新。",
+  "versionCode": 2,
+  "versionName": "1.0.1",
+  "apkUrl": "https://github.com/zhangtianxuan/tianxuan-releases/releases/download/v1.0.1/Tianxuan-1.0.1.apk",
+  "apkChecksum": "sha256:592ea2e42f65da85cd1cba120c9633d9ee3fa825f18c51ff8e53d1c01e3f73c6",
+  "notes": "更新启动器图标为桌面端同款紫色发光盾牌与玄字；其余功能不变。",
   "force": false,
   "publishedAt": "2026-12-06"
 }
