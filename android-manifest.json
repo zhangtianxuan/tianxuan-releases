@@ -1,9 +1,9 @@
 {
-  "versionCode": 4,
-  "versionName": "1.0.3",
-  "apkUrl": "https://github.com/zhangtianxuan/tianxuan-releases/releases/download/v1.0.3/Tianxuan-1.0.3.apk",
-  "apkChecksum": "sha256:9239e73dda49cfd0bcc0e25d6eedf5376e237822922f9ab97498b2bfbd6c9094",
-  "notes": "修复无语音识别/相机能力时点击入口闪退：启动前预检可用应用并异常兜底；输入栏改为横向布局，输入框独占一行、工具图标另起一行；优化输入框高度与系统栏避让。",
-  "force": false,
+  "versionCode": 5,
+  "versionName": "1.0.4",
+  "apkUrl": "https://github.com/zhangtianxuan/tianxuan-releases/releases/download/v1.0.4/Tianxuan-1.0.4.apk",
+  "apkChecksum": "sha256:66d8c040cd998309893db91e8a24677e99ba5392e0b41803472099b6a2c3a77e",
+  "notes": "新增模型切换：对话、视觉、图片、视频模型均可在设置页下拉选择，首页可快捷切换对话模型；主模型繁忙、限流或网关异常时自动切换备选模型重试，鉴权与参数错误不自动切换。",
+  "force": true,
   "publishedAt": "2026-12-06"
 }
