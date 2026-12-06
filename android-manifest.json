@@ -1,9 +1,9 @@
 {
-  "versionCode": 3,
-  "versionName": "1.0.2",
-  "apkUrl": "https://github.com/zhangtianxuan/tianxuan-releases/releases/download/v1.0.2/Tianxuan-1.0.2.apk",
-  "apkChecksum": "sha256:a63bf6e883646f3602e2394c6be44d9c6709f44cf6ba2778de3e7bf1cf76e176",
-  "notes": "修复首页顶部被状态栏遮挡、底部输入栏被导航栏挡住；空会话增加引导占位；语音输入增加能力检查与异常兜底，避免无语音引擎时闪退。",
+  "versionCode": 4,
+  "versionName": "1.0.3",
+  "apkUrl": "https://github.com/zhangtianxuan/tianxuan-releases/releases/download/v1.0.3/Tianxuan-1.0.3.apk",
+  "apkChecksum": "sha256:9239e73dda49cfd0bcc0e25d6eedf5376e237822922f9ab97498b2bfbd6c9094",
+  "notes": "修复无语音识别/相机能力时点击入口闪退：启动前预检可用应用并异常兜底；输入栏改为横向布局，输入框独占一行、工具图标另起一行；优化输入框高度与系统栏避让。",
   "force": false,
   "publishedAt": "2026-12-06"
 }
