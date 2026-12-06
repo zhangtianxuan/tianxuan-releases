@@ -2,7 +2,7 @@
   "versionCode": 1,
   "versionName": "1.0.0",
   "apkUrl": "https://github.com/zhangtianxuan/tianxuan-releases/releases/download/v1.0.0/Tianxuan-1.0.0.apk",
-  "apkChecksum": "sha256:fcaf93993f6f9289fedcee3f7f19130d05d6b4667b55741daf1c72be1a35070c",
+  "apkChecksum": "sha256:9e0c085d849d076ec5fb1079fbb43b7aa1149f9e216dd28a136c1dad9545c179",
   "notes": "首版：流式对话、附图理解、Markdown 渲染、文生图/文生视频、语音输入与朗读、拍照附图、视频全屏、App 内自更新。",
   "force": false,
   "publishedAt": "2026-12-06"
