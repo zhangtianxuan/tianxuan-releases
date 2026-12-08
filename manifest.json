@@ -1,0 +1,15 @@
+{
+  "version": "1.0.1",
+  "released_at": "2026-12-08",
+  "channel": "stable",
+  "notes": "新增受控联网下载工具：可把链接对应的安装包/APK/压缩包/文档/图片等保存到 downloads 文件夹；限定保存目录、大小上限与类型白名单，仅保存不运行；拦截本机/内网地址与目录穿越。",
+  "package": {
+    "onedir_url": "https://github.com/zhangtianxuan/tianxuan-releases/releases/download/v1.0.1/Tianxuan-1.0.1.zip",
+    "onefile_url": "https://github.com/zhangtianxuan/tianxuan-releases/releases/download/v1.0.1/Tianxuan-onefile-1.0.1.exe",
+    "setup_url": "https://YOUR_HOST/releases/Tianxuan-1.0.1-setup.exe",
+    "onedir_checksum": "sha256:1dd7381d1571e393011469acc582af32e5b978033557c251fbc710a48f1a02ea",
+    "onefile_checksum": "sha256:0b61ccba54c5ef34d6e4bff7818288b6b3ccaa5209aed4d15fd853960784d90c",
+    "setup_checksum": "sha256:28759832384a6f9823be4ec3d4d4870e4bbbcdba8ea1d0ed3f47160b3b2c76ef",
+    "signature_fingerprint": "1408E225BC44F84891F9DC42A732B2C7FA8A95E4"
+  }
+}
