@@ -1,15 +1,15 @@
 {
-  "version": "1.0.2",
+  "version": "1.0.3",
   "released_at": "2026-12-08",
   "channel": "stable",
-  "notes": "修复云端对话通道：主模型限流/报错时自动回退备选模型；输出 token 上限对齐 flash 模型 16384 上限，消除 400；云端异常落本地日志而非静默失败；本地离线时工具闭环回退云端。",
+  "notes": "修复下载/联网工具未被调用：流式决策轮未聚出工具调用时回退非流式二次决策；系统提示词补充已挂载工具能力说明，避免模型自述无法下载；联网搜索工具回传结果条目（标题/链接/摘要），便于挑选官方链接再精读或下载。",
   "package": {
-    "onedir_url": "https://github.com/zhangtianxuan/tianxuan-releases/releases/download/v1.0.2/Tianxuan-1.0.2.zip",
-    "onefile_url": "https://github.com/zhangtianxuan/tianxuan-releases/releases/download/v1.0.2/Tianxuan-onefile-1.0.2.exe",
-    "setup_url": "https://github.com/zhangtianxuan/tianxuan-releases/releases/download/v1.0.2/Tianxuan-1.0.2-setup.exe",
-    "onedir_checksum": "sha256:a00aeabf6e1e7d831757c1d89b575d4528100a8f2dafb4970d7281a9d44fde3f",
-    "onefile_checksum": "sha256:ec6c078713e165affbc5743be76236b564471b0644253678cde29e5c1a7fb3d6",
-    "setup_checksum": "sha256:b5ff3b712bb7c5b31e593a1df4d9d39b9be7b99532cffbda63e8cb3bc69b2366",
+    "onedir_url": "https://github.com/zhangtianxuan/tianxuan-releases/releases/download/v1.0.3/Tianxuan-1.0.3.zip",
+    "onefile_url": "https://github.com/zhangtianxuan/tianxuan-releases/releases/download/v1.0.3/Tianxuan-onefile-1.0.3.exe",
+    "setup_url": "https://github.com/zhangtianxuan/tianxuan-releases/releases/download/v1.0.3/Tianxuan-1.0.3-setup.exe",
+    "onedir_checksum": "sha256:33a9c0ffc3a51e506416e00389cdd8029ebf841601881f8882360fb3d8639eaa",
+    "onefile_checksum": "sha256:0a9538404849dac8fd46f4c21336f651828a68aeceaf6b75310d33aa83fb5d95",
+    "setup_checksum": "sha256:8e6ac8fe11803f89adfcaee7668079e463116946479df6c68b37ce0c12d3638f",
     "signature_fingerprint": "1408E225BC44F84891F9DC42A732B2C7FA8A95E4"
   }
 }
